@@ -1,7 +1,10 @@
-def curse(weapon_damage):
-    lesser_cursed = weapon_damage * 0.5
-    greater_cursed = weapon_damage * 0.25
-    return lesser_cursed, greater_cursed
+def enchant_and_attack(target_health, damage, weapon):
+    enchanted_damage = damage + 10
+    new_health = target_health - enchanted_damage
+    enchanted_weapon = "enchanted " + weapon
+    return enchanted_weapon, new_health
 
-
-print(curse(int(input())))
+a = int(input())
+b = int(input())
+c = input()
+print(enchant_and_attack(a, b, c))
